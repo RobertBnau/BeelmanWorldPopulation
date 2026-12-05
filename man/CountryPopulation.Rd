@@ -7,13 +7,14 @@
 CountryPopulation(country)
 }
 \arguments{
-\item{country}{A contry with data in the WorldPopulation Dataset}
+\item{country}{A character string representing a country
+present in the WorldPopulation dataset.}
 }
 \value{
-A graph national population over time
+A ggplot object showing national population over time.
 }
 \description{
-Using ggplot and the WorldPopulation dataset, this function
+Using ggplot2 and the WorldPopulation dataset, this function
 creates a graph of national population over time.
 }
 \examples{
